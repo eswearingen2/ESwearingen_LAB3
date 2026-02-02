@@ -7,3 +7,5 @@ Removes From list
 from Lab3_eswearingen_replace import supplies
 
 del supplies[5]
+print(supplies)
+print(f"Total number of items brought to the camping trip: {len(supplies)}")
