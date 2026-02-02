@@ -11,3 +11,5 @@ supplies.append('dog collar')
 supplies.append('ball')
 supplies.append('canoe')
 supplies.append('dog food')
+
+print(sorted(supplies, reverse=True))
