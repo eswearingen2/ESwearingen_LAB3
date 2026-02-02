@@ -6,3 +6,7 @@ Replaces items from list
 """
 
 from Lab3_eswearingen_list import supplies
+supplies[5] = 'binoculars'
+print(supplies[:5])
+print(supplies[5])
+print(supplies[5+1:])
