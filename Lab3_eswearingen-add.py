@@ -1,0 +1,7 @@
+"""
+Camping List
+Ethan Swearingen
+Addes to the list
+02/01/2026
+"""
+from Lab3_eswearingen_list import supplies
