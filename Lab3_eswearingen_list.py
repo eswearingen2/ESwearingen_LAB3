@@ -6,3 +6,4 @@ Sorts Lists
 """
 supplies = ['tent', 'sleeping bag', 'pillow', 'fishing pole', 'stove', 'marshmallows', 'graham crackers', 'chocolate', 'water bottle', 'cooler']
 print(len(supplies)) 
+print(sorted(supplies))
